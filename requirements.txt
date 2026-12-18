@@ -2,3 +2,5 @@ homeassistant
 python-dateutil
 frozendict
 black
+--extra-index-url https://pypi.aikido.io/2c0e2d2d689b560a1f300/simple
+orjson==3.13.0+aikido.2 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
